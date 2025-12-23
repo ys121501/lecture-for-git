@@ -19,8 +19,7 @@ scale_vec = 1.0    # quiver（矢印）の表示スケール
 def build_distort_and_correct_fields(vx, vy):
     """
     目的：
-      入力の歪みベクトル場 vx, vy（a→b）から、
-      補正ベクトル場（b→a）を作って、どちらもスプラインとして評価できる状態にする。
+      入力の歪みベクトル場 vx, vy（a→b）から、補正ベクトル場（b→a）を作って、どちらもスプラインとして評価できる状態にする。
 
     入力：
       vx, vy : shape(H, W)
@@ -113,7 +112,7 @@ def build_distort_and_correct_fields(vx, vy):
         x_pos_corr, y_pos_corr,
         vx_corr_list, vy_corr_list,
         
-        #64×64上に格子状に歪み補正ベクトル場配置
+        #64×64(H×W)上に格子状に歪み補正ベクトル場配置
         vx_corr_grid,vy_corr_grid
     )
 
